@@ -1,0 +1,59 @@
+{
+  "id": "./",
+  "name": "Carmen & Francisco · Nuestra boda",
+  "short_name": "C & F",
+  "description": "Información, horarios, regalos y ubicación de la boda de Carmen y Francisco. Sábado 6 de febrero de 2027, Desagüe Rupanco, Osorno.",
+  "lang": "es-CL",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#f1f0ea",
+  "theme_color": "#f1f0ea",
+  "categories": ["lifestyle", "events"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Información del día",
+      "short_name": "Info",
+      "description": "Horarios, vestimenta y recomendaciones",
+      "url": "./#info",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Lista de regalos",
+      "short_name": "Regalos",
+      "description": "Datos para transferencia directa",
+      "url": "./#regalos",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Ubicación y ruta",
+      "short_name": "Mapa",
+      "description": "Cómo llegar a Desagüe Rupanco",
+      "url": "./#celebracion",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

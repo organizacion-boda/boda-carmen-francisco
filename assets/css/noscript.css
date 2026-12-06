@@ -1,0 +1,13 @@
+/* Ajustes para navegadores sin JavaScript. */
+.loader,
+.edge {
+  display: none !important;
+}
+
+body.is-loading {
+  overflow: auto !important;
+}
+
+.photo-grid img {
+  opacity: 1 !important;
+}
